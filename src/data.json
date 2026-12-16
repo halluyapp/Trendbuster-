@@ -1,0 +1,2894 @@
+{
+  "title": "Trendbuster 2026",
+  "theme": "The year we lost the plot",
+  "period": {
+    "start": "2026-09-05 08:23",
+    "end": "2026-12-16 14:28",
+    "activeDays": 103,
+    "label": "5 Sep – 16 Dec 2026"
+  },
+  "quality": {
+    "sourceEntries": 82033,
+    "messageRows": 81712,
+    "systemRows": 320,
+    "senderLabels": 97,
+    "blankMessageRows": 565,
+    "deletedMessageRows": 361,
+    "editedMessageRows": 646,
+    "mediaMessageRows": 19898,
+    "outOfPeriod": [
+      {
+        "date": "01/01/1970",
+        "time": "00:59"
+      }
+    ]
+  },
+  "group": {
+    "messages": 81712,
+    "senderLabels": 97,
+    "monthlyMessages": {
+      "2026-09": 22172,
+      "2026-10": 19273,
+      "2026-11": 9983,
+      "2026-12": 30284
+    },
+    "monthlyLeaders": [
+      {
+        "month": "2026-09",
+        "messages": 22172,
+        "leader": "Beauty X ❤️",
+        "leaderMessages": 3160
+      },
+      {
+        "month": "2026-10",
+        "messages": 19273,
+        "leader": "Beauty X ❤️",
+        "leaderMessages": 3634
+      },
+      {
+        "month": "2026-11",
+        "messages": 9983,
+        "leader": "MAN OF PEACE",
+        "leaderMessages": 682
+      },
+      {
+        "month": "2026-12",
+        "messages": 30284,
+        "leader": "My Spider Woman 💫🌹",
+        "leaderMessages": 2962
+      }
+    ],
+    "busiestDay": {
+      "date": "2026-12-08",
+      "messages": 3503
+    },
+    "peakHour": {
+      "hour": 21,
+      "messages": 8867
+    },
+    "hourlyMessages": {
+      "0": 3340,
+      "1": 1764,
+      "2": 455,
+      "3": 92,
+      "4": 114,
+      "5": 153,
+      "6": 357,
+      "7": 1277,
+      "8": 1722,
+      "9": 3044,
+      "10": 4165,
+      "11": 3999,
+      "12": 3372,
+      "13": 2825,
+      "14": 2460,
+      "15": 2304,
+      "16": 3492,
+      "17": 3771,
+      "18": 4563,
+      "19": 5508,
+      "20": 7743,
+      "21": 8867,
+      "22": 8607,
+      "23": 7718
+    },
+    "peakWeekday": {
+      "day": "Tuesday",
+      "messages": 15362
+    },
+    "rollingHour": {
+      "messages": 935,
+      "start": "2026-12-12T23:45",
+      "end": "2026-12-13T00:45"
+    },
+    "averageMessagesPerActiveDay": 793.3,
+    "medianMessagesPerActiveDay": 480,
+    "messageLeaders": [
+      {
+        "name": "Beauty X ❤️",
+        "messages": 8277,
+        "rank": 1
+      },
+      {
+        "name": "BIG Sammie 👑✨🫠",
+        "messages": 4207,
+        "rank": 2
+      },
+      {
+        "name": "Momma 💞✋",
+        "messages": 4150,
+        "rank": 3
+      },
+      {
+        "name": "Hecate❤️‍🔥🔥⊙⊝⊜",
+        "messages": 4115,
+        "rank": 4
+      },
+      {
+        "name": "My Spider Woman 💫🌹",
+        "messages": 3893,
+        "rank": 5
+      },
+      {
+        "name": "Beauty💝",
+        "messages": 3263,
+        "rank": 6
+      },
+      {
+        "name": "darasimi ⛓️",
+        "messages": 2867,
+        "rank": 7
+      },
+      {
+        "name": "TOLUWANIMI 💜",
+        "messages": 2663,
+        "rank": 8
+      },
+      {
+        "name": "Ruby",
+        "messages": 2397,
+        "rank": 9
+      },
+      {
+        "name": "Nevertheless🥰😘",
+        "messages": 2386,
+        "rank": 10
+      }
+    ],
+    "activeDayLeaders": [
+      {
+        "name": "Beauty X ❤️",
+        "activeDays": 96,
+        "rank": 1
+      },
+      {
+        "name": "BIG Sammie 👑✨🫠",
+        "activeDays": 91,
+        "rank": 2
+      },
+      {
+        "name": "Hecate❤️‍🔥🔥⊙⊝⊜",
+        "activeDays": 87,
+        "rank": 3
+      },
+      {
+        "name": "Ruby",
+        "activeDays": 85,
+        "rank": 4
+      },
+      {
+        "name": "darasimi ⛓️",
+        "activeDays": 84,
+        "rank": 5
+      },
+      {
+        "name": "Zion🙂",
+        "activeDays": 82,
+        "rank": 6
+      },
+      {
+        "name": "Jeffrey 🤓",
+        "activeDays": 76,
+        "rank": 7
+      },
+      {
+        "name": "Nc 🧃",
+        "activeDays": 76,
+        "rank": 8
+      },
+      {
+        "name": "Beauty💝",
+        "activeDays": 75,
+        "rank": 9
+      },
+      {
+        "name": "JJ Smart 💙🤍",
+        "activeDays": 70,
+        "rank": 10
+      }
+    ],
+    "nightLeaders": [
+      {
+        "name": "Beauty X ❤️",
+        "count": 1880
+      },
+      {
+        "name": "My Spider Woman 💫🌹",
+        "count": 1396
+      },
+      {
+        "name": "BIG Sammie 👑✨🫠",
+        "count": 1073
+      },
+      {
+        "name": "Momma 💞✋",
+        "count": 945
+      },
+      {
+        "name": "TOLUWANIMI 💜",
+        "count": 878
+      },
+      {
+        "name": "darasimi ⛓️",
+        "count": 856
+      },
+      {
+        "name": "Hecate❤️‍🔥🔥⊙⊝⊜",
+        "count": 856
+      },
+      {
+        "name": "Nevertheless🥰😘",
+        "count": 756
+      },
+      {
+        "name": "Beauty💝",
+        "count": 691
+      },
+      {
+        "name": "Zion🙂",
+        "count": 686
+      }
+    ],
+    "mediaLeaders": [
+      {
+        "name": "My Spider Woman 💫🌹",
+        "count": 1920
+      },
+      {
+        "name": "Beauty X ❤️",
+        "count": 1620
+      },
+      {
+        "name": "BIG Sammie 👑✨🫠",
+        "count": 1458
+      },
+      {
+        "name": "Hecate❤️‍🔥🔥⊙⊝⊜",
+        "count": 1245
+      },
+      {
+        "name": "Lia 🤍Dove 🕊",
+        "count": 1001
+      },
+      {
+        "name": "MAN OF PEACE",
+        "count": 787
+      },
+      {
+        "name": "DISCIPLE OF JESUS🌕📿💥🙇‍♂️",
+        "count": 769
+      },
+      {
+        "name": "No Name..",
+        "count": 739
+      },
+      {
+        "name": "Momma 💞✋",
+        "count": 677
+      },
+      {
+        "name": "samiat😝💕🌸",
+        "count": 643
+      }
+    ],
+    "questionLeaders": [
+      {
+        "name": "Beauty X ❤️",
+        "count": 684
+      },
+      {
+        "name": "Geebola ❣️",
+        "count": 371
+      },
+      {
+        "name": "MAN OF PEACE",
+        "count": 292
+      },
+      {
+        "name": "My Spider Woman 💫🌹",
+        "count": 261
+      },
+      {
+        "name": "𝑩𝒐𝒍𝒂𝒏𝒍𝒆𝑺𝒛𝒏",
+        "count": 253
+      },
+      {
+        "name": "Favour",
+        "count": 239
+      },
+      {
+        "name": "Momma 💞✋",
+        "count": 229
+      },
+      {
+        "name": "BIG Sammie 👑✨🫠",
+        "count": 209
+      },
+      {
+        "name": "★𝓕𝓲𝔂𝓲𝓷~𝓯𝓸𝓵𝓾𝔀𝓪◍★❤️🎀",
+        "count": 209
+      },
+      {
+        "name": "No Name..",
+        "count": 199
+      }
+    ],
+    "emojiCounts": {
+      "😂": 22053,
+      "😭": 9105,
+      "😹": 7979,
+      "🤭": 5267,
+      "🥹": 4192,
+      "😩": 2517,
+      "💔": 2444,
+      "🥲": 2042,
+      "🌚": 1992,
+      "😒": 1384,
+      "🫴": 1219,
+      "🤧": 1112,
+      "❤": 1076,
+      "🙂": 944,
+      "💕": 906
+    },
+    "tagTargets": [
+      {
+        "name": "Momma 💞✋",
+        "count": 275,
+        "isGroupTag": false
+      },
+      {
+        "name": "Beauty X ❤️",
+        "count": 266,
+        "isGroupTag": false
+      },
+      {
+        "name": "all",
+        "count": 232,
+        "isGroupTag": true
+      },
+      {
+        "name": "darasimi ⛓️",
+        "count": 202,
+        "isGroupTag": false
+      },
+      {
+        "name": "Hecate❤️‍🔥🔥⊙⊝⊜",
+        "count": 180,
+        "isGroupTag": false
+      },
+      {
+        "name": "BIG Sammie 👑✨🫠",
+        "count": 161,
+        "isGroupTag": false
+      },
+      {
+        "name": "Geebola ❣️",
+        "count": 120,
+        "isGroupTag": false
+      },
+      {
+        "name": "TOLUWANIMI 💜",
+        "count": 118,
+        "isGroupTag": false
+      },
+      {
+        "name": "Meng Meng 海航🌸",
+        "count": 114,
+        "isGroupTag": false
+      },
+      {
+        "name": "Gløw Rïé💕💕",
+        "count": 113,
+        "isGroupTag": false
+      },
+      {
+        "name": "Nevertheless🥰😘",
+        "count": 113,
+        "isGroupTag": false
+      },
+      {
+        "name": "samiat😝💕🌸",
+        "count": 111,
+        "isGroupTag": false
+      },
+      {
+        "name": "Ruby",
+        "count": 109,
+        "isGroupTag": false
+      },
+      {
+        "name": "Beauty💝",
+        "count": 100,
+        "isGroupTag": false
+      },
+      {
+        "name": "JJ Smart 💙🤍",
+        "count": 100,
+        "isGroupTag": false
+      },
+      {
+        "name": "My Spider Woman 💫🌹",
+        "count": 87,
+        "isGroupTag": false
+      },
+      {
+        "name": "Favour",
+        "count": 87,
+        "isGroupTag": false
+      },
+      {
+        "name": "𝑇𝑖𝑎𝑟𝑎⁷",
+        "count": 86,
+        "isGroupTag": false
+      },
+      {
+        "name": "MAN OF PEACE",
+        "count": 86,
+        "isGroupTag": false
+      },
+      {
+        "name": "꧁༺𝑽𝒆𝒍𝒐𝒖𝒓𝒂༻꧂🦋✨",
+        "count": 80,
+        "isGroupTag": false
+      },
+      {
+        "name": "₴₮₳ⱤⱠł₦₲➳❣️",
+        "count": 79,
+        "isGroupTag": false
+      },
+      {
+        "name": "Jeffrey 🤓",
+        "count": 77,
+        "isGroupTag": false
+      },
+      {
+        "name": "𝑩𝒐𝒍𝒂𝒏𝒍𝒆𝑺𝒛𝒏",
+        "count": 73,
+        "isGroupTag": false
+      },
+      {
+        "name": "Julian's Stitches",
+        "count": 71,
+        "isGroupTag": false
+      },
+      {
+        "name": "Demilades💕💞🥰❤️",
+        "count": 68,
+        "isGroupTag": false
+      },
+      {
+        "name": "Gift❣️",
+        "count": 65,
+        "isGroupTag": false
+      },
+      {
+        "name": "Sweet Phycopath 🙂‍↔️🫴",
+        "count": 65,
+        "isGroupTag": false
+      },
+      {
+        "name": "༒PSALM TV OFFICIAL ༒",
+        "count": 61,
+        "isGroupTag": false
+      },
+      {
+        "name": "Ihechukwu",
+        "count": 60,
+        "isGroupTag": false
+      },
+      {
+        "name": "Blossom",
+        "count": 59,
+        "isGroupTag": false
+      },
+      {
+        "name": "Zion🙂",
+        "count": 59,
+        "isGroupTag": false
+      },
+      {
+        "name": "MÂRŁEY BRØWŇ💫👻",
+        "count": 58,
+        "isGroupTag": false
+      },
+      {
+        "name": "øłüçĥï",
+        "count": 58,
+        "isGroupTag": false
+      },
+      {
+        "name": "★𝓕𝓲𝔂𝓲𝓷~𝓯𝓸𝓵𝓾𝔀𝓪◍★❤️🎀",
+        "count": 57,
+        "isGroupTag": false
+      },
+      {
+        "name": "Eufings technology",
+        "count": 55,
+        "isGroupTag": false
+      },
+      {
+        "name": "Ãrìké",
+        "count": 54,
+        "isGroupTag": false
+      },
+      {
+        "name": "✨💎 𝔾 𝔼 𝕄 𝕄 𝕐 💎✨",
+        "count": 54,
+        "isGroupTag": false
+      },
+      {
+        "name": "ALEXANDER",
+        "count": 52,
+        "isGroupTag": false
+      },
+      {
+        "name": "Lia 🤍Dove 🕊",
+        "count": 51,
+        "isGroupTag": false
+      },
+      {
+        "name": "~Ifeoluwa❤️",
+        "count": 47,
+        "isGroupTag": false
+      },
+      {
+        "name": "Cuties 🥰",
+        "count": 46,
+        "isGroupTag": false
+      },
+      {
+        "name": "Tofunmi 💞",
+        "count": 42,
+        "isGroupTag": false
+      },
+      {
+        "name": "Anonymous🤦🏾‍♀️💔",
+        "count": 39,
+        "isGroupTag": false
+      },
+      {
+        "name": "Aishat ❣️🫶",
+        "count": 36,
+        "isGroupTag": false
+      },
+      {
+        "name": "~🦋Chrissy💞🦋",
+        "count": 35,
+        "isGroupTag": false
+      },
+      {
+        "name": "Faith 🙈🌹",
+        "count": 35,
+        "isGroupTag": false
+      },
+      {
+        "name": "~Racheal~😝🤭🌚",
+        "count": 34,
+        "isGroupTag": false
+      },
+      {
+        "name": "Temmy",
+        "count": 33,
+        "isGroupTag": false
+      },
+      {
+        "name": "Sophie 💀❤️",
+        "count": 33,
+        "isGroupTag": false
+      },
+      {
+        "name": "Nc 🧃",
+        "count": 32,
+        "isGroupTag": false
+      },
+      {
+        "name": "Victoria",
+        "count": 31,
+        "isGroupTag": false
+      },
+      {
+        "name": "No Name..",
+        "count": 30,
+        "isGroupTag": false
+      },
+      {
+        "name": "DISCIPLE OF JESUS🌕📿💥🙇‍♂️",
+        "count": 28,
+        "isGroupTag": false
+      },
+      {
+        "name": "EXPERT",
+        "count": 27,
+        "isGroupTag": false
+      },
+      {
+        "name": "Mikasa.💕",
+        "count": 27,
+        "isGroupTag": false
+      },
+      {
+        "name": "🧟🧟MãX🧌🧌🧌",
+        "count": 25,
+        "isGroupTag": false
+      },
+      {
+        "name": "Mary",
+        "count": 23,
+        "isGroupTag": false
+      },
+      {
+        "name": "ALONE",
+        "count": 21,
+        "isGroupTag": false
+      },
+      {
+        "name": "Success 💜",
+        "count": 21,
+        "isGroupTag": false
+      },
+      {
+        "name": "Fiyora❤️‍🩹💎",
+        "count": 20,
+        "isGroupTag": false
+      },
+      {
+        "name": "Number ending 3741",
+        "count": 17,
+        "isGroupTag": false
+      },
+      {
+        "name": "Precious",
+        "count": 16,
+        "isGroupTag": false
+      },
+      {
+        "name": "Number ending 2248",
+        "count": 16,
+        "isGroupTag": false
+      },
+      {
+        "name": "Divine💗",
+        "count": 15,
+        "isGroupTag": false
+      },
+      {
+        "name": "~Mariassumpta",
+        "count": 13,
+        "isGroupTag": false
+      },
+      {
+        "name": "Josie🥰✨😘",
+        "count": 13,
+        "isGroupTag": false
+      },
+      {
+        "name": "GeminiForth🥺🥺💕",
+        "count": 13,
+        "isGroupTag": false
+      },
+      {
+        "name": "𝔄𝔟𝔦𝔬𝔡𝔲𝔫♧♡♤♑",
+        "count": 12,
+        "isGroupTag": false
+      },
+      {
+        "name": "Mara’s Store",
+        "count": 11,
+        "isGroupTag": false
+      },
+      {
+        "name": "~Gift",
+        "count": 11,
+        "isGroupTag": false
+      },
+      {
+        "name": "~🩵♡●Jose🌝✧🍀phi🤍✧nah✧💎๑❥",
+        "count": 9,
+        "isGroupTag": false
+      },
+      {
+        "name": "Pelumi",
+        "count": 7,
+        "isGroupTag": false
+      },
+      {
+        "name": "All About Cyril ❣️💓💯",
+        "count": 7,
+        "isGroupTag": false
+      },
+      {
+        "name": "~Bhig maxxy",
+        "count": 6,
+        "isGroupTag": false
+      },
+      {
+        "name": "~Steph⟬⟭⁷",
+        "count": 6,
+        "isGroupTag": false
+      },
+      {
+        "name": "Dollarry🤡",
+        "count": 6,
+        "isGroupTag": false
+      },
+      {
+        "name": "FORTUNE GNF❤️🖤",
+        "count": 6,
+        "isGroupTag": false
+      },
+      {
+        "name": "~Samiatꨄ🥹🌸💕",
+        "count": 5,
+        "isGroupTag": false
+      },
+      {
+        "name": "NotasaintnoradevilJAW😔😒🥺😏",
+        "count": 5,
+        "isGroupTag": false
+      },
+      {
+        "name": "𝓤𝓷𝓴𝓷𝓸𝔀𝓷 𝓾𝓼𝓮𝓻",
+        "count": 5,
+        "isGroupTag": false
+      },
+      {
+        "name": "𝑇𝐸𝐷𝐷 🚀 🚀",
+        "count": 4,
+        "isGroupTag": false
+      },
+      {
+        "name": "~🌸A`rik Kth_V🐻💜",
+        "count": 4,
+        "isGroupTag": false
+      },
+      {
+        "name": "~VC",
+        "count": 3,
+        "isGroupTag": false
+      },
+      {
+        "name": "۝.𝔍𝚞𝚠𝖔n",
+        "count": 3,
+        "isGroupTag": false
+      },
+      {
+        "name": "🌸 𝐹𝒾𝓎𝒾𝓃 🌸",
+        "count": 2,
+        "isGroupTag": false
+      },
+      {
+        "name": "Number ending 9435",
+        "count": 2,
+        "isGroupTag": false
+      },
+      {
+        "name": "Number ending 3600",
+        "count": 2,
+        "isGroupTag": false
+      },
+      {
+        "name": "Maria",
+        "count": 2,
+        "isGroupTag": false
+      },
+      {
+        "name": "Princess 👑💞💝",
+        "count": 2,
+        "isGroupTag": false
+      },
+      {
+        "name": "~Amie",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "PEPSIMANIA",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "~Sylvia🌈",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "VIBES IKA",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "Big Dan",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "✞ Elly ✞🎧💕",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "~Loner 🧐🧐🧐😮‍💨",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "~!ꨄ..𝑻𝒆𝒎𝒊𝒍𝒐𝒍𝒖𝒘𝒂ꨄ!🥹💕",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "~✨💎 𝔾 𝔼 𝕄 𝕄 𝕐 💎✨",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "~ØYINDAMOLA",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "Hannie 😒🙂💞",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "Moi Sunshine 🌞 💖🥹",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "~winch 👽👿",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "Number ending 0252",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "chiomdavid36",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "~Fhuluey💗🎀🩷",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "I",
+        "count": 1,
+        "isGroupTag": false
+      },
+      {
+        "name": "G_N_F☮️",
+        "count": 1,
+        "isGroupTag": false
+      }
+    ],
+    "phrasePairs": [
+      {
+        "phrase": "i dey",
+        "count": 963
+      },
+      {
+        "phrase": "i no",
+        "count": 901
+      },
+      {
+        "phrase": "how are",
+        "count": 863
+      },
+      {
+        "phrase": "are you",
+        "count": 857
+      },
+      {
+        "phrase": "i go",
+        "count": 769
+      },
+      {
+        "phrase": "i'm good",
+        "count": 725
+      },
+      {
+        "phrase": "how are you",
+        "count": 659
+      },
+      {
+        "phrase": "make i",
+        "count": 586
+      },
+      {
+        "phrase": "i don",
+        "count": 578
+      },
+      {
+        "phrase": "no be",
+        "count": 558
+      },
+      {
+        "phrase": "you dey",
+        "count": 533
+      },
+      {
+        "phrase": "no dey",
+        "count": 520
+      },
+      {
+        "phrase": "and you",
+        "count": 464
+      },
+      {
+        "phrase": "you doing",
+        "count": 440
+      },
+      {
+        "phrase": "are you doing",
+        "count": 424
+      },
+      {
+        "phrase": "you no",
+        "count": 390
+      },
+      {
+        "phrase": "i don't",
+        "count": 376
+      },
+      {
+        "phrase": "i just",
+        "count": 375
+      },
+      {
+        "phrase": "i love",
+        "count": 350
+      },
+      {
+        "phrase": "for this",
+        "count": 339
+      }
+    ],
+    "textStats": {
+      "textMessages": 59526,
+      "meanWords": 5.72,
+      "medianWords": 4.0,
+      "longestWords": 861,
+      "longestAuthor": "BIG Sammie 👑✨🫠"
+    },
+    "quietGap": {
+      "minutes": 1009,
+      "from": "2026-10-24T22:49",
+      "lastSender": "Victoria",
+      "to": "2026-10-25T15:38",
+      "nextSender": "JJ Smart 💙🤍"
+    },
+    "threeHourPauses": {
+      "count": 141,
+      "closers": [
+        {
+          "name": "Nc 🧃",
+          "count": 18
+        },
+        {
+          "name": "Jeffrey 🤓",
+          "count": 8
+        },
+        {
+          "name": "Momma 💞✋",
+          "count": 6
+        },
+        {
+          "name": "Aishat ❣️🫶",
+          "count": 6
+        },
+        {
+          "name": "Beauty X ❤️",
+          "count": 6
+        },
+        {
+          "name": "BIG Sammie 👑✨🫠",
+          "count": 6
+        },
+        {
+          "name": "Zion🙂",
+          "count": 6
+        },
+        {
+          "name": "JJ Smart 💙🤍",
+          "count": 5
+        },
+        {
+          "name": "🧟🧟MãX🧌🧌🧌",
+          "count": 5
+        },
+        {
+          "name": "MAN OF PEACE",
+          "count": 5
+        }
+      ],
+      "openers": [
+        {
+          "name": "Ruby",
+          "count": 11
+        },
+        {
+          "name": "Nc 🧃",
+          "count": 10
+        },
+        {
+          "name": "Momma 💞✋",
+          "count": 8
+        },
+        {
+          "name": "Zion🙂",
+          "count": 8
+        },
+        {
+          "name": "JJ Smart 💙🤍",
+          "count": 7
+        },
+        {
+          "name": "My Spider Woman 💫🌹",
+          "count": 6
+        },
+        {
+          "name": "Hecate❤️‍🔥🔥⊙⊝⊜",
+          "count": 5
+        },
+        {
+          "name": "~Racheal~😝🤭🌚",
+          "count": 4
+        },
+        {
+          "name": "𝑩𝒐𝒍𝒂𝒏𝒍𝒆𝑺𝒛𝒏",
+          "count": 4
+        },
+        {
+          "name": "꧁༺𝑽𝒆𝒍𝒐𝒖𝒓𝒂༻꧂🦋✨",
+          "count": 4
+        }
+      ]
+    },
+    "twoMinuteHandoffs": [
+      {
+        "members": [
+          "Beauty X ❤️",
+          "Meng Meng 海航🌸"
+        ],
+        "count": 1184
+      },
+      {
+        "members": [
+          "Beauty X ❤️",
+          "Hecate❤️‍🔥🔥⊙⊝⊜"
+        ],
+        "count": 714
+      },
+      {
+        "members": [
+          "Hecate❤️‍🔥🔥⊙⊝⊜",
+          "Julian's Stitches"
+        ],
+        "count": 680
+      },
+      {
+        "members": [
+          "BIG Sammie 👑✨🫠",
+          "Beauty X ❤️"
+        ],
+        "count": 635
+      },
+      {
+        "members": [
+          "Beauty X ❤️",
+          "Gift❣️"
+        ],
+        "count": 608
+      },
+      {
+        "members": [
+          "My Spider Woman 💫🌹",
+          "darasimi ⛓️"
+        ],
+        "count": 596
+      },
+      {
+        "members": [
+          "Beauty X ❤️",
+          "Momma 💞✋"
+        ],
+        "count": 576
+      },
+      {
+        "members": [
+          "Beauty X ❤️",
+          "Eufings technology"
+        ],
+        "count": 573
+      },
+      {
+        "members": [
+          "Beauty X ❤️",
+          "🧟🧟MãX🧌🧌🧌"
+        ],
+        "count": 569
+      },
+      {
+        "members": [
+          "Momma 💞✋",
+          "darasimi ⛓️"
+        ],
+        "count": 500
+      }
+    ]
+  },
+  "members": [
+    {
+      "id": "3e1c6ce361",
+      "name": "Beauty X ❤️",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 8277,
+      "rank": 1,
+      "activeDays": 96,
+      "activeDaysRank": 1,
+      "mediaMessages": 1620,
+      "nightMessages": 1880,
+      "questionMarks": 684,
+      "taggedCount": 266,
+      "blankMessageRows": 85,
+      "deletedMessageRows": 19,
+      "peakHour": 22,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "8140d907bc",
+      "name": "BIG Sammie 👑✨🫠",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 4207,
+      "rank": 2,
+      "activeDays": 91,
+      "activeDaysRank": 2,
+      "mediaMessages": 1458,
+      "nightMessages": 1073,
+      "questionMarks": 209,
+      "taggedCount": 161,
+      "blankMessageRows": 34,
+      "deletedMessageRows": 57,
+      "peakHour": 23,
+      "topEmoji": "😹"
+    },
+    {
+      "id": "f2dc1e08dc",
+      "name": "Momma 💞✋",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 4150,
+      "rank": 3,
+      "activeDays": 57,
+      "activeDaysRank": 13,
+      "mediaMessages": 677,
+      "nightMessages": 945,
+      "questionMarks": 229,
+      "taggedCount": 275,
+      "blankMessageRows": 7,
+      "deletedMessageRows": 5,
+      "peakHour": 18,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "32cf138a6b",
+      "name": "Hecate❤️‍🔥🔥⊙⊝⊜",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 4115,
+      "rank": 4,
+      "activeDays": 87,
+      "activeDaysRank": 3,
+      "mediaMessages": 1245,
+      "nightMessages": 856,
+      "questionMarks": 1,
+      "taggedCount": 180,
+      "blankMessageRows": 12,
+      "deletedMessageRows": 23,
+      "peakHour": 21,
+      "topEmoji": "😹"
+    },
+    {
+      "id": "6967acef39",
+      "name": "My Spider Woman 💫🌹",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 3893,
+      "rank": 5,
+      "activeDays": 52,
+      "activeDaysRank": 18,
+      "mediaMessages": 1920,
+      "nightMessages": 1396,
+      "questionMarks": 261,
+      "taggedCount": 87,
+      "blankMessageRows": 19,
+      "deletedMessageRows": 7,
+      "peakHour": 21,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "c9ab027c4b",
+      "name": "Beauty💝",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 3263,
+      "rank": 6,
+      "activeDays": 75,
+      "activeDaysRank": 9,
+      "mediaMessages": 194,
+      "nightMessages": 691,
+      "questionMarks": 67,
+      "taggedCount": 100,
+      "blankMessageRows": 8,
+      "deletedMessageRows": 0,
+      "peakHour": 21,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "4594aa468f",
+      "name": "darasimi ⛓️",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 2867,
+      "rank": 7,
+      "activeDays": 84,
+      "activeDaysRank": 5,
+      "mediaMessages": 414,
+      "nightMessages": 856,
+      "questionMarks": 172,
+      "taggedCount": 202,
+      "blankMessageRows": 86,
+      "deletedMessageRows": 0,
+      "peakHour": 21,
+      "topEmoji": "😹"
+    },
+    {
+      "id": "f4f4301c03",
+      "name": "TOLUWANIMI 💜",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 2663,
+      "rank": 8,
+      "activeDays": 69,
+      "activeDaysRank": 11,
+      "mediaMessages": 492,
+      "nightMessages": 878,
+      "questionMarks": 113,
+      "taggedCount": 118,
+      "blankMessageRows": 13,
+      "deletedMessageRows": 5,
+      "peakHour": 21,
+      "topEmoji": "🤭"
+    },
+    {
+      "id": "b217e98c3b",
+      "name": "Ruby",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 2397,
+      "rank": 9,
+      "activeDays": 85,
+      "activeDaysRank": 4,
+      "mediaMessages": 409,
+      "nightMessages": 598,
+      "questionMarks": 106,
+      "taggedCount": 109,
+      "blankMessageRows": 13,
+      "deletedMessageRows": 5,
+      "peakHour": 21,
+      "topEmoji": "🥲"
+    },
+    {
+      "id": "b8cc75f28a",
+      "name": "Nevertheless🥰😘",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 2386,
+      "rank": 10,
+      "activeDays": 55,
+      "activeDaysRank": 17,
+      "mediaMessages": 154,
+      "nightMessages": 756,
+      "questionMarks": 37,
+      "taggedCount": 113,
+      "blankMessageRows": 9,
+      "deletedMessageRows": 3,
+      "peakHour": 22,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "c778c7ef87",
+      "name": "Julian's Stitches",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 2309,
+      "rank": 11,
+      "activeDays": 57,
+      "activeDaysRank": 13,
+      "mediaMessages": 105,
+      "nightMessages": 651,
+      "questionMarks": 105,
+      "taggedCount": 71,
+      "blankMessageRows": 5,
+      "deletedMessageRows": 5,
+      "peakHour": 21,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "d999a12515",
+      "name": "Gift❣️",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 2050,
+      "rank": 12,
+      "activeDays": 48,
+      "activeDaysRank": 21,
+      "mediaMessages": 165,
+      "nightMessages": 469,
+      "questionMarks": 156,
+      "taggedCount": 65,
+      "blankMessageRows": 4,
+      "deletedMessageRows": 2,
+      "peakHour": 20,
+      "topEmoji": "😹"
+    },
+    {
+      "id": "15ea74b1d2",
+      "name": "MAN OF PEACE",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1990,
+      "rank": 13,
+      "activeDays": 41,
+      "activeDaysRank": 29,
+      "mediaMessages": 787,
+      "nightMessages": 272,
+      "questionMarks": 292,
+      "taggedCount": 86,
+      "blankMessageRows": 8,
+      "deletedMessageRows": 9,
+      "peakHour": 20,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "340d8660dd",
+      "name": "Lia 🤍Dove 🕊",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1908,
+      "rank": 14,
+      "activeDays": 23,
+      "activeDaysRank": 51,
+      "mediaMessages": 1001,
+      "nightMessages": 340,
+      "questionMarks": 35,
+      "taggedCount": 51,
+      "blankMessageRows": 7,
+      "deletedMessageRows": 24,
+      "peakHour": 21,
+      "topEmoji": "😹"
+    },
+    {
+      "id": "8e6d76e0ff",
+      "name": "Nc 🧃",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1821,
+      "rank": 15,
+      "activeDays": 76,
+      "activeDaysRank": 7,
+      "mediaMessages": 498,
+      "nightMessages": 540,
+      "questionMarks": 86,
+      "taggedCount": 32,
+      "blankMessageRows": 37,
+      "deletedMessageRows": 19,
+      "peakHour": 22,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "f4cdf65437",
+      "name": "Jeffrey 🤓",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1806,
+      "rank": 16,
+      "activeDays": 76,
+      "activeDaysRank": 7,
+      "mediaMessages": 384,
+      "nightMessages": 407,
+      "questionMarks": 177,
+      "taggedCount": 77,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 2,
+      "peakHour": 16,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "2e71583dbc",
+      "name": "samiat😝💕🌸",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1668,
+      "rank": 17,
+      "activeDays": 32,
+      "activeDaysRank": 41,
+      "mediaMessages": 643,
+      "nightMessages": 481,
+      "questionMarks": 68,
+      "taggedCount": 111,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 0,
+      "peakHour": 20,
+      "topEmoji": "😭"
+    },
+    {
+      "id": "8e7ca42e8b",
+      "name": "Meng Meng 海航🌸",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1621,
+      "rank": 18,
+      "activeDays": 42,
+      "activeDaysRank": 27,
+      "mediaMessages": 262,
+      "nightMessages": 352,
+      "questionMarks": 2,
+      "taggedCount": 114,
+      "blankMessageRows": 8,
+      "deletedMessageRows": 5,
+      "peakHour": 23,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "4d36e68825",
+      "name": "Geebola ❣️",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1612,
+      "rank": 19,
+      "activeDays": 42,
+      "activeDaysRank": 27,
+      "mediaMessages": 571,
+      "nightMessages": 647,
+      "questionMarks": 371,
+      "taggedCount": 120,
+      "blankMessageRows": 5,
+      "deletedMessageRows": 4,
+      "peakHour": 23,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "bf82ea32f2",
+      "name": "No Name..",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1531,
+      "rank": 20,
+      "activeDays": 15,
+      "activeDaysRank": 56,
+      "mediaMessages": 739,
+      "nightMessages": 440,
+      "questionMarks": 199,
+      "taggedCount": 30,
+      "blankMessageRows": 19,
+      "deletedMessageRows": 2,
+      "peakHour": 19,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "fce13a00ed",
+      "name": "Ãrìké",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1528,
+      "rank": 21,
+      "activeDays": 49,
+      "activeDaysRank": 20,
+      "mediaMessages": 354,
+      "nightMessages": 363,
+      "questionMarks": 157,
+      "taggedCount": 54,
+      "blankMessageRows": 9,
+      "deletedMessageRows": 7,
+      "peakHour": 22,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "f755bda1d3",
+      "name": "DISCIPLE OF JESUS🌕📿💥🙇‍♂️",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1505,
+      "rank": 22,
+      "activeDays": 31,
+      "activeDaysRank": 42,
+      "mediaMessages": 769,
+      "nightMessages": 211,
+      "questionMarks": 81,
+      "taggedCount": 28,
+      "blankMessageRows": 4,
+      "deletedMessageRows": 5,
+      "peakHour": 12,
+      "topEmoji": "😭"
+    },
+    {
+      "id": "7647cc949a",
+      "name": "Zion🙂",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1451,
+      "rank": 23,
+      "activeDays": 82,
+      "activeDaysRank": 6,
+      "mediaMessages": 256,
+      "nightMessages": 686,
+      "questionMarks": 14,
+      "taggedCount": 59,
+      "blankMessageRows": 20,
+      "deletedMessageRows": 25,
+      "peakHour": 22,
+      "topEmoji": "❤"
+    },
+    {
+      "id": "4035e82dd0",
+      "name": "Divine💗",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1364,
+      "rank": 24,
+      "activeDays": 56,
+      "activeDaysRank": 15,
+      "mediaMessages": 319,
+      "nightMessages": 374,
+      "questionMarks": 97,
+      "taggedCount": 15,
+      "blankMessageRows": 8,
+      "deletedMessageRows": 3,
+      "peakHour": 20,
+      "topEmoji": "😹"
+    },
+    {
+      "id": "d8ccd9e2e4",
+      "name": "𝑩𝒐𝒍𝒂𝒏𝒍𝒆𝑺𝒛𝒏",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1260,
+      "rank": 25,
+      "activeDays": 58,
+      "activeDaysRank": 12,
+      "mediaMessages": 317,
+      "nightMessages": 345,
+      "questionMarks": 253,
+      "taggedCount": 73,
+      "blankMessageRows": 4,
+      "deletedMessageRows": 7,
+      "peakHour": 20,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "39c9666a62",
+      "name": "🧟🧟MãX🧌🧌🧌",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1248,
+      "rank": 26,
+      "activeDays": 46,
+      "activeDaysRank": 23,
+      "mediaMessages": 524,
+      "nightMessages": 357,
+      "questionMarks": 41,
+      "taggedCount": 25,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 3,
+      "peakHour": 22,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "3c2c373da3",
+      "name": "Aishat ❣️🫶",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1062,
+      "rank": 27,
+      "activeDays": 46,
+      "activeDaysRank": 23,
+      "mediaMessages": 320,
+      "nightMessages": 343,
+      "questionMarks": 75,
+      "taggedCount": 36,
+      "blankMessageRows": 8,
+      "deletedMessageRows": 1,
+      "peakHour": 22,
+      "topEmoji": "🤭"
+    },
+    {
+      "id": "83440fadb9",
+      "name": "JJ Smart 💙🤍",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 995,
+      "rank": 28,
+      "activeDays": 70,
+      "activeDaysRank": 10,
+      "mediaMessages": 236,
+      "nightMessages": 206,
+      "questionMarks": 37,
+      "taggedCount": 100,
+      "blankMessageRows": 8,
+      "deletedMessageRows": 1,
+      "peakHour": 21,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "50d6f48a36",
+      "name": "Fiyora❤️‍🩹💎",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 764,
+      "rank": 29,
+      "activeDays": 15,
+      "activeDaysRank": 56,
+      "mediaMessages": 68,
+      "nightMessages": 308,
+      "questionMarks": 121,
+      "taggedCount": 20,
+      "blankMessageRows": 13,
+      "deletedMessageRows": 1,
+      "peakHour": 19,
+      "topEmoji": "😭"
+    },
+    {
+      "id": "c3d83ae97b",
+      "name": "𝔄𝔟𝔦𝔬𝔡𝔲𝔫♧♡♤♑",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 754,
+      "rank": 30,
+      "activeDays": 36,
+      "activeDaysRank": 37,
+      "mediaMessages": 308,
+      "nightMessages": 363,
+      "questionMarks": 46,
+      "taggedCount": 12,
+      "blankMessageRows": 4,
+      "deletedMessageRows": 5,
+      "peakHour": 0,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "2e047e1935",
+      "name": "Eufings technology",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 733,
+      "rank": 31,
+      "activeDays": 29,
+      "activeDaysRank": 45,
+      "mediaMessages": 40,
+      "nightMessages": 119,
+      "questionMarks": 38,
+      "taggedCount": 55,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 4,
+      "peakHour": 11,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "d3d367955a",
+      "name": "★𝓕𝓲𝔂𝓲𝓷~𝓯𝓸𝓵𝓾𝔀𝓪◍★❤️🎀",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 721,
+      "rank": 32,
+      "activeDays": 41,
+      "activeDaysRank": 29,
+      "mediaMessages": 55,
+      "nightMessages": 271,
+      "questionMarks": 209,
+      "taggedCount": 57,
+      "blankMessageRows": 7,
+      "deletedMessageRows": 6,
+      "peakHour": 23,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "6b7477132d",
+      "name": "Gløw Rïé💕💕",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 705,
+      "rank": 33,
+      "activeDays": 56,
+      "activeDaysRank": 15,
+      "mediaMessages": 94,
+      "nightMessages": 99,
+      "questionMarks": 154,
+      "taggedCount": 113,
+      "blankMessageRows": 3,
+      "deletedMessageRows": 3,
+      "peakHour": 20,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "57bd296b6a",
+      "name": "𝑇𝑖𝑎𝑟𝑎⁷",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 693,
+      "rank": 34,
+      "activeDays": 38,
+      "activeDaysRank": 34,
+      "mediaMessages": 271,
+      "nightMessages": 259,
+      "questionMarks": 196,
+      "taggedCount": 86,
+      "blankMessageRows": 2,
+      "deletedMessageRows": 1,
+      "peakHour": 22,
+      "topEmoji": "😹"
+    },
+    {
+      "id": "6a48494f4d",
+      "name": "༒PSALM TV OFFICIAL ༒",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 690,
+      "rank": 35,
+      "activeDays": 38,
+      "activeDaysRank": 34,
+      "mediaMessages": 149,
+      "nightMessages": 134,
+      "questionMarks": 65,
+      "taggedCount": 61,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 9,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "c80459ca35",
+      "name": "Success 💜",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 653,
+      "rank": 36,
+      "activeDays": 24,
+      "activeDaysRank": 50,
+      "mediaMessages": 243,
+      "nightMessages": 269,
+      "questionMarks": 24,
+      "taggedCount": 21,
+      "blankMessageRows": 15,
+      "deletedMessageRows": 2,
+      "peakHour": 23,
+      "topEmoji": "😹"
+    },
+    {
+      "id": "91b9562958",
+      "name": "₴₮₳ⱤⱠł₦₲➳❣️",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 645,
+      "rank": 37,
+      "activeDays": 40,
+      "activeDaysRank": 31,
+      "mediaMessages": 116,
+      "nightMessages": 193,
+      "questionMarks": 173,
+      "taggedCount": 79,
+      "blankMessageRows": 2,
+      "deletedMessageRows": 3,
+      "peakHour": 21,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "95cbba20d0",
+      "name": "꧁༺𝑽𝒆𝒍𝒐𝒖𝒓𝒂༻꧂🦋✨",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 612,
+      "rank": 38,
+      "activeDays": 52,
+      "activeDaysRank": 18,
+      "mediaMessages": 124,
+      "nightMessages": 176,
+      "questionMarks": 49,
+      "taggedCount": 80,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 3,
+      "peakHour": 23,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "d81ac0b25f",
+      "name": "Tofunmi 💞",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 603,
+      "rank": 39,
+      "activeDays": 31,
+      "activeDaysRank": 42,
+      "mediaMessages": 229,
+      "nightMessages": 258,
+      "questionMarks": 28,
+      "taggedCount": 42,
+      "blankMessageRows": 5,
+      "deletedMessageRows": 11,
+      "peakHour": 23,
+      "topEmoji": "😭"
+    },
+    {
+      "id": "e6284a593d",
+      "name": "Favour",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 581,
+      "rank": 40,
+      "activeDays": 43,
+      "activeDaysRank": 25,
+      "mediaMessages": 23,
+      "nightMessages": 116,
+      "questionMarks": 239,
+      "taggedCount": 87,
+      "blankMessageRows": 3,
+      "deletedMessageRows": 19,
+      "peakHour": 17,
+      "topEmoji": "😹"
+    },
+    {
+      "id": "1740fb2a8c",
+      "name": "Ihechukwu",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 528,
+      "rank": 41,
+      "activeDays": 34,
+      "activeDaysRank": 40,
+      "mediaMessages": 103,
+      "nightMessages": 122,
+      "questionMarks": 37,
+      "taggedCount": 60,
+      "blankMessageRows": 8,
+      "deletedMessageRows": 2,
+      "peakHour": 21,
+      "topEmoji": "😹"
+    },
+    {
+      "id": "4855e44268",
+      "name": "Precious",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 519,
+      "rank": 42,
+      "activeDays": 29,
+      "activeDaysRank": 45,
+      "mediaMessages": 193,
+      "nightMessages": 182,
+      "questionMarks": 3,
+      "taggedCount": 16,
+      "blankMessageRows": 2,
+      "deletedMessageRows": 2,
+      "peakHour": 22,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "38842afb33",
+      "name": "✨💎 𝔾 𝔼 𝕄 𝕄 𝕐 💎✨",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 447,
+      "rank": 43,
+      "activeDays": 26,
+      "activeDaysRank": 48,
+      "mediaMessages": 80,
+      "nightMessages": 262,
+      "questionMarks": 23,
+      "taggedCount": 54,
+      "blankMessageRows": 10,
+      "deletedMessageRows": 15,
+      "peakHour": 1,
+      "topEmoji": "😹"
+    },
+    {
+      "id": "2e710cb159",
+      "name": "Demilades💕💞🥰❤️",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 334,
+      "rank": 44,
+      "activeDays": 37,
+      "activeDaysRank": 36,
+      "mediaMessages": 31,
+      "nightMessages": 206,
+      "questionMarks": 12,
+      "taggedCount": 68,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 0,
+      "peakHour": 23,
+      "topEmoji": "😹"
+    },
+    {
+      "id": "00add954c2",
+      "name": "GeminiForth🥺🥺💕",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 314,
+      "rank": 45,
+      "activeDays": 40,
+      "activeDaysRank": 31,
+      "mediaMessages": 93,
+      "nightMessages": 168,
+      "questionMarks": 12,
+      "taggedCount": 13,
+      "blankMessageRows": 3,
+      "deletedMessageRows": 1,
+      "peakHour": 23,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "43227cad30",
+      "name": "Number ending 9598",
+      "isNumberLabel": true,
+      "numberTail": "9598",
+      "messages": 312,
+      "rank": 46,
+      "activeDays": 12,
+      "activeDaysRank": 58,
+      "mediaMessages": 46,
+      "nightMessages": 6,
+      "questionMarks": 11,
+      "taggedCount": 0,
+      "blankMessageRows": 2,
+      "deletedMessageRows": 3,
+      "peakHour": 16,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "bdfdc5c22a",
+      "name": "~Racheal~😝🤭🌚",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 306,
+      "rank": 47,
+      "activeDays": 47,
+      "activeDaysRank": 22,
+      "mediaMessages": 29,
+      "nightMessages": 90,
+      "questionMarks": 0,
+      "taggedCount": 34,
+      "blankMessageRows": 2,
+      "deletedMessageRows": 6,
+      "peakHour": 12,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "53a69c53a3",
+      "name": "Blossom",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 293,
+      "rank": 48,
+      "activeDays": 39,
+      "activeDaysRank": 33,
+      "mediaMessages": 43,
+      "nightMessages": 63,
+      "questionMarks": 61,
+      "taggedCount": 59,
+      "blankMessageRows": 3,
+      "deletedMessageRows": 3,
+      "peakHour": 17,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "f52a3b7983",
+      "name": "FORTUNE GNF❤️🖤",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 288,
+      "rank": 49,
+      "activeDays": 9,
+      "activeDaysRank": 60,
+      "mediaMessages": 49,
+      "nightMessages": 38,
+      "questionMarks": 29,
+      "taggedCount": 6,
+      "blankMessageRows": 6,
+      "deletedMessageRows": 0,
+      "peakHour": 9,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "df8cd538ba",
+      "name": "Victoria",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 277,
+      "rank": 50,
+      "activeDays": 36,
+      "activeDaysRank": 37,
+      "mediaMessages": 91,
+      "nightMessages": 92,
+      "questionMarks": 7,
+      "taggedCount": 31,
+      "blankMessageRows": 3,
+      "deletedMessageRows": 3,
+      "peakHour": 16,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "ae536254d8",
+      "name": "𝓤𝓷𝓴𝓷𝓸𝔀𝓷 𝓾𝓼𝓮𝓻",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 253,
+      "rank": 51,
+      "activeDays": 7,
+      "activeDaysRank": 65,
+      "mediaMessages": 78,
+      "nightMessages": 19,
+      "questionMarks": 17,
+      "taggedCount": 5,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 3,
+      "peakHour": 8,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "1df09d6b5d",
+      "name": "MÂRŁEY BRØWŇ💫👻",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 232,
+      "rank": 52,
+      "activeDays": 23,
+      "activeDaysRank": 51,
+      "mediaMessages": 52,
+      "nightMessages": 126,
+      "questionMarks": 20,
+      "taggedCount": 58,
+      "blankMessageRows": 2,
+      "deletedMessageRows": 3,
+      "peakHour": 23,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "3edad88d6b",
+      "name": "øłüçĥï",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 231,
+      "rank": 53,
+      "activeDays": 43,
+      "activeDaysRank": 25,
+      "mediaMessages": 34,
+      "nightMessages": 81,
+      "questionMarks": 47,
+      "taggedCount": 58,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 0,
+      "peakHour": 21,
+      "topEmoji": "🥹"
+    },
+    {
+      "id": "956e228823",
+      "name": "ALEXANDER",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 221,
+      "rank": 54,
+      "activeDays": 19,
+      "activeDaysRank": 54,
+      "mediaMessages": 43,
+      "nightMessages": 115,
+      "questionMarks": 33,
+      "taggedCount": 52,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 2,
+      "peakHour": 0,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "41b55e3014",
+      "name": "Temmy",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 175,
+      "rank": 55,
+      "activeDays": 35,
+      "activeDaysRank": 39,
+      "mediaMessages": 17,
+      "nightMessages": 36,
+      "questionMarks": 35,
+      "taggedCount": 33,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 22,
+      "topEmoji": "🌚"
+    },
+    {
+      "id": "eb7ec071aa",
+      "name": "Faith 🙈🌹",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 138,
+      "rank": 56,
+      "activeDays": 30,
+      "activeDaysRank": 44,
+      "mediaMessages": 21,
+      "nightMessages": 8,
+      "questionMarks": 15,
+      "taggedCount": 35,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 2,
+      "peakHour": 11,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "7f81252528",
+      "name": "Sweet Phycopath 🙂‍↔️🫴",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 124,
+      "rank": 57,
+      "activeDays": 27,
+      "activeDaysRank": 47,
+      "mediaMessages": 29,
+      "nightMessages": 26,
+      "questionMarks": 11,
+      "taggedCount": 65,
+      "blankMessageRows": 4,
+      "deletedMessageRows": 2,
+      "peakHour": 9,
+      "topEmoji": "❤"
+    },
+    {
+      "id": "f397a7cb05",
+      "name": "Mara’s Store",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 118,
+      "rank": 58,
+      "activeDays": 6,
+      "activeDaysRank": 68,
+      "mediaMessages": 33,
+      "nightMessages": 60,
+      "questionMarks": 9,
+      "taggedCount": 11,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 22,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "90d8248eaf",
+      "name": "Number ending 0210",
+      "isNumberLabel": true,
+      "numberTail": "0210",
+      "messages": 107,
+      "rank": 59,
+      "activeDays": 9,
+      "activeDaysRank": 60,
+      "mediaMessages": 6,
+      "nightMessages": 43,
+      "questionMarks": 18,
+      "taggedCount": 0,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 20,
+      "topEmoji": "😹"
+    },
+    {
+      "id": "f129718160",
+      "name": "Princess 👑💞💝",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 100,
+      "rank": 60,
+      "activeDays": 7,
+      "activeDaysRank": 65,
+      "mediaMessages": 4,
+      "nightMessages": 22,
+      "questionMarks": 1,
+      "taggedCount": 2,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 0,
+      "peakHour": 10,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "82ba4bf6ab",
+      "name": "Number ending 5368",
+      "isNumberLabel": true,
+      "numberTail": "5368",
+      "messages": 99,
+      "rank": 61,
+      "activeDays": 4,
+      "activeDaysRank": 77,
+      "mediaMessages": 15,
+      "nightMessages": 83,
+      "questionMarks": 10,
+      "taggedCount": 0,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 1,
+      "peakHour": 0,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "ab504b2de8",
+      "name": "۝.𝔍𝚞𝚠𝖔n",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 95,
+      "rank": 62,
+      "activeDays": 7,
+      "activeDaysRank": 65,
+      "mediaMessages": 33,
+      "nightMessages": 14,
+      "questionMarks": 10,
+      "taggedCount": 3,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 0,
+      "peakHour": 11,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "095c0bb627",
+      "name": "Cuties 🥰",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 93,
+      "rank": 63,
+      "activeDays": 18,
+      "activeDaysRank": 55,
+      "mediaMessages": 19,
+      "nightMessages": 34,
+      "questionMarks": 2,
+      "taggedCount": 46,
+      "blankMessageRows": 3,
+      "deletedMessageRows": 3,
+      "peakHour": 22,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "f4ef6d6024",
+      "name": "Number ending 2410",
+      "isNumberLabel": true,
+      "numberTail": "2410",
+      "messages": 90,
+      "rank": 64,
+      "activeDays": 20,
+      "activeDaysRank": 53,
+      "mediaMessages": 18,
+      "nightMessages": 6,
+      "questionMarks": 8,
+      "taggedCount": 0,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 18,
+      "topEmoji": "💔"
+    },
+    {
+      "id": "14c8571eff",
+      "name": "Number ending 9332",
+      "isNumberLabel": true,
+      "numberTail": "9332",
+      "messages": 87,
+      "rank": 65,
+      "activeDays": 26,
+      "activeDaysRank": 48,
+      "mediaMessages": 12,
+      "nightMessages": 21,
+      "questionMarks": 8,
+      "taggedCount": 0,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 17,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "19362fd77e",
+      "name": "NotasaintnoradevilJAW😔😒🥺😏",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 83,
+      "rank": 66,
+      "activeDays": 8,
+      "activeDaysRank": 63,
+      "mediaMessages": 11,
+      "nightMessages": 1,
+      "questionMarks": 6,
+      "taggedCount": 5,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 19,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "499d502736",
+      "name": "Number ending 0252",
+      "isNumberLabel": true,
+      "numberTail": "0252",
+      "messages": 75,
+      "rank": 67,
+      "activeDays": 1,
+      "activeDaysRank": 92,
+      "mediaMessages": 17,
+      "nightMessages": 0,
+      "questionMarks": 6,
+      "taggedCount": 1,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 1,
+      "peakHour": 13,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "ccbf602a79",
+      "name": "~🌸A`rik Kth_V🐻💜",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 68,
+      "rank": 68,
+      "activeDays": 6,
+      "activeDaysRank": 68,
+      "mediaMessages": 2,
+      "nightMessages": 0,
+      "questionMarks": 6,
+      "taggedCount": 4,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 1,
+      "peakHour": 15,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "da4d0691f4",
+      "name": "Number ending 4397",
+      "isNumberLabel": true,
+      "numberTail": "4397",
+      "messages": 67,
+      "rank": 69,
+      "activeDays": 2,
+      "activeDaysRank": 85,
+      "mediaMessages": 18,
+      "nightMessages": 67,
+      "questionMarks": 9,
+      "taggedCount": 0,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 0,
+      "peakHour": 22,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "d23f149a70",
+      "name": "Pelumi",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 55,
+      "rank": 70,
+      "activeDays": 5,
+      "activeDaysRank": 73,
+      "mediaMessages": 4,
+      "nightMessages": 1,
+      "questionMarks": 4,
+      "taggedCount": 7,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 10,
+      "topEmoji": "😌"
+    },
+    {
+      "id": "932e5e3ee3",
+      "name": "𝑇𝐸𝐷𝐷 🚀 🚀",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 52,
+      "rank": 71,
+      "activeDays": 4,
+      "activeDaysRank": 77,
+      "mediaMessages": 13,
+      "nightMessages": 11,
+      "questionMarks": 0,
+      "taggedCount": 4,
+      "blankMessageRows": 2,
+      "deletedMessageRows": 0,
+      "peakHour": 11,
+      "topEmoji": "😭"
+    },
+    {
+      "id": "70c3b37be1",
+      "name": "F🥹❤️‍🩹",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 50,
+      "rank": 72,
+      "activeDays": 6,
+      "activeDaysRank": 68,
+      "mediaMessages": 13,
+      "nightMessages": 19,
+      "questionMarks": 6,
+      "taggedCount": 0,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 19,
+      "topEmoji": "🥹"
+    },
+    {
+      "id": "c6e3c0bc0a",
+      "name": "Feranmi",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 47,
+      "rank": 73,
+      "activeDays": 9,
+      "activeDaysRank": 60,
+      "mediaMessages": 9,
+      "nightMessages": 36,
+      "questionMarks": 3,
+      "taggedCount": 0,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 0,
+      "topEmoji": "😭"
+    },
+    {
+      "id": "2add8e6ac7",
+      "name": "All About Cyril ❣️💓💯",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 44,
+      "rank": 74,
+      "activeDays": 5,
+      "activeDaysRank": 73,
+      "mediaMessages": 23,
+      "nightMessages": 0,
+      "questionMarks": 0,
+      "taggedCount": 7,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 1,
+      "peakHour": 18,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "2f40c6bdb3",
+      "name": "Number ending 8455",
+      "isNumberLabel": true,
+      "numberTail": "8455",
+      "messages": 43,
+      "rank": 75,
+      "activeDays": 12,
+      "activeDaysRank": 58,
+      "mediaMessages": 8,
+      "nightMessages": 14,
+      "questionMarks": 1,
+      "taggedCount": 0,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 21,
+      "topEmoji": "😎"
+    },
+    {
+      "id": "f63794b0f1",
+      "name": "EXPERT",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 40,
+      "rank": 76,
+      "activeDays": 8,
+      "activeDaysRank": 63,
+      "mediaMessages": 3,
+      "nightMessages": 1,
+      "questionMarks": 0,
+      "taggedCount": 27,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 0,
+      "peakHour": 17,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "3e182b1ea9",
+      "name": "Maria",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 38,
+      "rank": 77,
+      "activeDays": 6,
+      "activeDaysRank": 68,
+      "mediaMessages": 11,
+      "nightMessages": 2,
+      "questionMarks": 3,
+      "taggedCount": 2,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 8,
+      "topEmoji": "😹"
+    },
+    {
+      "id": "4767a258bf",
+      "name": "chiomdavid36",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 19,
+      "rank": 78,
+      "activeDays": 5,
+      "activeDaysRank": 73,
+      "mediaMessages": 0,
+      "nightMessages": 2,
+      "questionMarks": 0,
+      "taggedCount": 1,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 20,
+      "topEmoji": "🤣"
+    },
+    {
+      "id": "fb023c50f0",
+      "name": "G_N_F☮️",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 17,
+      "rank": 79,
+      "activeDays": 2,
+      "activeDaysRank": 85,
+      "mediaMessages": 3,
+      "nightMessages": 2,
+      "questionMarks": 1,
+      "taggedCount": 1,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 10,
+      "topEmoji": "🌝"
+    },
+    {
+      "id": "94f85995c7",
+      "name": "Mary",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 17,
+      "rank": 80,
+      "activeDays": 5,
+      "activeDaysRank": 73,
+      "mediaMessages": 9,
+      "nightMessages": 2,
+      "questionMarks": 1,
+      "taggedCount": 23,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 12,
+      "topEmoji": "🤧"
+    },
+    {
+      "id": "af8a0969fe",
+      "name": "Number ending 2015",
+      "isNumberLabel": true,
+      "numberTail": "2015",
+      "messages": 16,
+      "rank": 81,
+      "activeDays": 3,
+      "activeDaysRank": 82,
+      "mediaMessages": 3,
+      "nightMessages": 0,
+      "questionMarks": 1,
+      "taggedCount": 0,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 13,
+      "topEmoji": "😹"
+    },
+    {
+      "id": "a8b442d1b0",
+      "name": "Number ending 3600",
+      "isNumberLabel": true,
+      "numberTail": "3600",
+      "messages": 13,
+      "rank": 82,
+      "activeDays": 4,
+      "activeDaysRank": 77,
+      "mediaMessages": 5,
+      "nightMessages": 8,
+      "questionMarks": 9,
+      "taggedCount": 2,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 0,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "73f727774f",
+      "name": "Dollarry🤡",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 12,
+      "rank": 83,
+      "activeDays": 2,
+      "activeDaysRank": 85,
+      "mediaMessages": 0,
+      "nightMessages": 0,
+      "questionMarks": 0,
+      "taggedCount": 6,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 1,
+      "peakHour": 11,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "8108ed428b",
+      "name": "VIBES IKA",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 10,
+      "rank": 84,
+      "activeDays": 6,
+      "activeDaysRank": 68,
+      "mediaMessages": 0,
+      "nightMessages": 4,
+      "questionMarks": 2,
+      "taggedCount": 1,
+      "blankMessageRows": 2,
+      "deletedMessageRows": 0,
+      "peakHour": 23,
+      "topEmoji": "🥶"
+    },
+    {
+      "id": "36e5d2f545",
+      "name": "✞ Elly ✞🎧💕",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 10,
+      "rank": 85,
+      "activeDays": 4,
+      "activeDaysRank": 77,
+      "mediaMessages": 0,
+      "nightMessages": 1,
+      "questionMarks": 0,
+      "taggedCount": 1,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 9,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "0ed82d8e33",
+      "name": "Number ending 2248",
+      "isNumberLabel": true,
+      "numberTail": "2248",
+      "messages": 8,
+      "rank": 86,
+      "activeDays": 4,
+      "activeDaysRank": 77,
+      "mediaMessages": 6,
+      "nightMessages": 5,
+      "questionMarks": 1,
+      "taggedCount": 16,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 22,
+      "topEmoji": "🤦"
+    },
+    {
+      "id": "da7cafdf16",
+      "name": "Dee~empire",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 7,
+      "rank": 87,
+      "activeDays": 3,
+      "activeDaysRank": 82,
+      "mediaMessages": 2,
+      "nightMessages": 2,
+      "questionMarks": 2,
+      "taggedCount": 0,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 2,
+      "topEmoji": "😩"
+    },
+    {
+      "id": "ca73ab6556",
+      "name": "I",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 7,
+      "rank": 88,
+      "activeDays": 1,
+      "activeDaysRank": 92,
+      "mediaMessages": 5,
+      "nightMessages": 7,
+      "questionMarks": 0,
+      "taggedCount": 1,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 23,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "184fced237",
+      "name": "Number ending 7341",
+      "isNumberLabel": true,
+      "numberTail": "7341",
+      "messages": 6,
+      "rank": 89,
+      "activeDays": 1,
+      "activeDaysRank": 92,
+      "mediaMessages": 0,
+      "nightMessages": 0,
+      "questionMarks": 0,
+      "taggedCount": 0,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 13,
+      "topEmoji": ""
+    },
+    {
+      "id": "a5e907bade",
+      "name": "Josie🥰✨😘",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 6,
+      "rank": 90,
+      "activeDays": 3,
+      "activeDaysRank": 82,
+      "mediaMessages": 2,
+      "nightMessages": 1,
+      "questionMarks": 1,
+      "taggedCount": 13,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 17,
+      "topEmoji": "🥹"
+    },
+    {
+      "id": "e921596c8e",
+      "name": "Hannie 😒🙂💞",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 5,
+      "rank": 91,
+      "activeDays": 2,
+      "activeDaysRank": 85,
+      "mediaMessages": 4,
+      "nightMessages": 3,
+      "questionMarks": 0,
+      "taggedCount": 1,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 22,
+      "topEmoji": "😂"
+    },
+    {
+      "id": "151a9838b8",
+      "name": "Number ending 2809",
+      "isNumberLabel": true,
+      "numberTail": "2809",
+      "messages": 4,
+      "rank": 92,
+      "activeDays": 2,
+      "activeDaysRank": 85,
+      "mediaMessages": 0,
+      "nightMessages": 0,
+      "questionMarks": 0,
+      "taggedCount": 0,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 0,
+      "peakHour": 21,
+      "topEmoji": ""
+    },
+    {
+      "id": "95523f1590",
+      "name": "PEPSIMANIA",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 4,
+      "rank": 93,
+      "activeDays": 2,
+      "activeDaysRank": 85,
+      "mediaMessages": 0,
+      "nightMessages": 0,
+      "questionMarks": 1,
+      "taggedCount": 1,
+      "blankMessageRows": 1,
+      "deletedMessageRows": 0,
+      "peakHour": 17,
+      "topEmoji": ""
+    },
+    {
+      "id": "ddd13c5351",
+      "name": "DΛVΞ 🀄️",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 3,
+      "rank": 94,
+      "activeDays": 1,
+      "activeDaysRank": 92,
+      "mediaMessages": 1,
+      "nightMessages": 0,
+      "questionMarks": 1,
+      "taggedCount": 0,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 9,
+      "topEmoji": ""
+    },
+    {
+      "id": "a1bdaa942e",
+      "name": "BKC DIVA 🔥👑",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 2,
+      "rank": 95,
+      "activeDays": 2,
+      "activeDaysRank": 85,
+      "mediaMessages": 0,
+      "nightMessages": 0,
+      "questionMarks": 1,
+      "taggedCount": 0,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 10,
+      "topEmoji": "☺"
+    },
+    {
+      "id": "814edec3f6",
+      "name": "Obaloluwa 🙂⬇️",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1,
+      "rank": 96,
+      "activeDays": 1,
+      "activeDaysRank": 92,
+      "mediaMessages": 1,
+      "nightMessages": 0,
+      "questionMarks": 0,
+      "taggedCount": 0,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 17,
+      "topEmoji": ""
+    },
+    {
+      "id": "10bbc710d4",
+      "name": "sammy idol",
+      "isNumberLabel": false,
+      "numberTail": "",
+      "messages": 1,
+      "rank": 97,
+      "activeDays": 1,
+      "activeDaysRank": 92,
+      "mediaMessages": 0,
+      "nightMessages": 0,
+      "questionMarks": 0,
+      "taggedCount": 0,
+      "blankMessageRows": 0,
+      "deletedMessageRows": 0,
+      "peakHour": 14,
+      "topEmoji": ""
+    }
+  ]
+}

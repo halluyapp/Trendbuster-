@@ -1,0 +1,19 @@
+{
+  "name": "trendbuster-2026",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@fontsource/dm-mono": "^5.3.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}
