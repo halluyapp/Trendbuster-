@@ -1,6 +1,8 @@
 node_modules/
 dist/
 .vercel/
+/trendbuster-opening-mockup.png
+/trendbuster-screen-*.png
 .env
 .env.*
 !.env.example
